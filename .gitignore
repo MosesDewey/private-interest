@@ -1,0 +1,40 @@
+﻿# Dependencies
+**/node_modules/
+
+# Builds / Outputs
+**/dist/
+**/build/
+**/out/
+**/.next/
+**/.turbo/
+**/.vercel/
+**/.cache/
+**/.parcel-cache/
+**/coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Hardhat
+backend/artifacts/
+backend/cache/
+backend/typechain-types/
+
+# Project-specific
+backend/fhevmTemp/
